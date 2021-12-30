@@ -6,6 +6,6 @@
 |1|Aniruddh Gudi|Karwar Road, Hubli|Travelling, food|
 |2|Muthu Raj|Hoskote, Bengaluru|Badminton|
 |3|Pratik J|Nekaranagar, Hubli|Exploring|
-|4||Rohit N K|KUD road, Dharwad|Cricket|
+|4|Rohit N K|KUD road, Dharwad|Cricket|
 
 
